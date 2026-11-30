@@ -1,0 +1,23 @@
+{{ define "main" }}
+{{ $dir := printf "designs/%s/images/" .Params.folder }}
+{{ $cover := resources.Get (printf "%s%s" $dir .Params.cover) }}
+{{ $photos := resources.Match (printf "%s*.jpg" $dir) }}
+<div class="wrap">
+  <div class="design-head"><span class="tag" style="margin:0">{{ .Params.category }}</span><h1>{{ .Title }}</h1></div>
+  <div class="design">
+    <div>
+      {{ with $cover }}{{ $h := .Fit "1200x1000 webp q82" }}<img class="hero" src="{{ $h.RelPermalink }}" alt="{{ $.Title }}">{{ end }}
+      {{ if gt (len $photos) 1 }}<div class="gallery">{{ range $photos }}{{ $t := .Fill "300x300 Smart webp q75" }}{{ $f := .Fit "1600x1600 webp q82" }}<a href="{{ $f.RelPermalink }}"><img src="{{ $t.RelPermalink }}" alt="" loading="lazy"></a>{{ end }}</div>{{ end }}
+    </div>
+    <div>
+      {{ if or .Content hugo.IsServer }}<div class="panel story"><h2>The story</h2>
+        {{ if .Content }}{{ .Content }}{{ else }}<div class="placeholder">Story coming soon. Write it below the front matter in this design's index.md.</div>{{ end }}
+      </div>{{ end }}
+      <div class="panel"><h2>What it is</h2><p>{{ .Params.summary }}</p>
+        {{ with .Params.makerworld }}<a class="btn" href="{{ . }}">Print it: MakerWorld</a>{{ end }}
+        <a class="btn dark" href="{{ site.Params.github }}/tree/main/3D%20Designs/{{ replace .Params.folder " " "%20" }}">Files &amp; sources: GitHub</a>
+      </div>
+    </div>
+  </div>
+</div>
+{{ end }}

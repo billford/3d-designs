@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="wrap">
+  {{/* placeholders show only in `hugo server`, never on the live site */}}
+  {{ if or .Content hugo.IsServer }}<section class="intro">
+    <div class="text">{{ if .Content }}{{ .Content }}{{ else }}<div class="placeholder"><strong>Intro goes here.</strong> Write it in <code>site/content/_index.md</code>.</div>{{ end }}</div>
+    {{ with .Params.intro_image }}{{ with resources.Get . }}{{ $i := .Fit "900x700 webp q80" }}<img src="{{ $i.RelPermalink }}" alt="">{{ end }}{{ end }}
+  </section>{{ else }}<div style="height:36px"></div>{{ end }}
+  <h2 class="band">Latest builds</h2>
+  <div class="grid">{{ range (where site.RegularPages "Section" "designs").ByDate.Reverse }}{{ partial "card.html" . }}{{ end }}</div>
+</div>
+{{ end }}

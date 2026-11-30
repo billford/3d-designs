@@ -1,0 +1,7 @@
+{{ $img := resources.Get (printf "designs/%s/images/%s" .Params.folder .Params.cover) }}
+<a class="card" href="{{ .RelPermalink }}" data-cat="{{ .Params.category | urlize }}">
+  {{ with $img }}{{ $t := .Fill "640x480 Smart webp q78" }}<img src="{{ $t.RelPermalink }}" width="640" height="480" alt="{{ $.Title }}" loading="lazy">{{ end }}
+  <h3>{{ .Title }}</h3>
+  <p>{{ .Params.hook }}</p>
+  <span class="tag">{{ .Params.category }}</span>
+</a>

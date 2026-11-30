@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ if .IsHome }}{{ site.Title }}: {{ site.Params.tagline }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Params.summary }}{{ . }}{{ else }}{{ site.Params.tagline }}{{ end }}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+{{ with resources.Get "site.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/">{{ partial "logo.html" . }}<span class="word">Builds</span></a>
+  <p class="tagline">{{ site.Params.tagline }}</p>
+</div></header>
+<nav class="main"><div class="wrap">
+  {{ $cur := . }}{{ range site.Menus.main }}<a href="{{ .URL }}"{{ if $cur.IsMenuCurrent "main" . }} class="on"{{ end }}>{{ .Name }}</a>{{ end }}
+</div></nav>
+<main>{{ block "main" . }}{{ end }}</main>
+<footer class="site"><div class="wrap">
+  <p>{{ site.Params.credit }}</p>
+  <p>Designs are CC BY-NC-SA 4.0 unless a design says otherwise. The BX mark is the designer's signature. Files and sources: <a href="{{ site.Params.github }}">GitHub</a>.</p>
+</div></footer>
+</body>
+</html>

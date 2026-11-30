@@ -1,0 +1,46 @@
+baseURL = "https://bxbuilds.com/"
+locale = "en-us"
+title = "BX Builds"
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  tagline = "3D-printed props, planters, fidgets and signs. Designed, printed and photographed at home."
+  github = "https://github.com/billford/3d-designs"
+  credit = "Designed, printed, photographed and used by a human. The CAD code and the documentation were written with AI."
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[menus]
+  [[menus.main]]
+    name = "Designs"
+    pageRef = "/designs"
+    weight = 1
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 2
+  [[menus.main]]
+    name = "GitHub"
+    url = "https://github.com/billford/3d-designs"
+    weight = 3
+
+# The designs themselves live one level up, in "3D Designs/" (synced from the
+# vetted release bundles). Mounting them as assets lets Hugo resize the photos
+# without a second copy in the repo.
+[module]
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "../3D Designs"
+    target = "assets/designs"
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
