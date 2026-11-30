@@ -1,6 +1,6 @@
 # Halloween Hot Shoe Covers
 
-![Halloween Hot Shoe Covers](images/alien.png)
+![Halloween Hot Shoe Covers: Alien and Robot (with fit gauge)](images/alien.png)
 
 **Also on MakerWorld:** [Alien Hot Shoe Cover](https://makerworld.com/en/models/3403737-alien-hot-shoe-cover) · [Robot Hot Shoe Cover](https://makerworld.com/en/models/3403886-robot-hot-shoe-cover)
 

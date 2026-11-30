@@ -2,9 +2,12 @@
 
 ![Thanksgiving Pumpkins on Tall Yard Stakes](images/pumpkins_1.jpg)
 
+**Also on MakerWorld:** [Thanksgiving Pumpkins on Tall Yard Stakes](https://makerworld.com/en/models/3586430-thanksgiving-pumpkins-on-tall-yard-stakes)
+
 Two flat harvest pumpkins on tall push-in stakes. They're made to stand
-behind the designer's **Happy Thanksgiving** yard sign (a separate model)
-and show above it, one at each end, but they stand fine on their own in a bed or a
+behind the designer's
+[Happy Thanksgiving yard sign](https://makerworld.com/en/models/3647661-happy-thanksgiving-yard-sign-with-turkey)
+(a separate model) and show above it, one at each end, but they stand fine on their own in a bed or a
 planter.
 
 Each pumpkin has raised art on a backing board, with the lobes, stem line and

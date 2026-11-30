@@ -30,8 +30,13 @@ the way it is**.
 <td align="center" width="33%"><a href="3D%20Designs/Thanksgiving%20Pumpkins"><img src="3D%20Designs/Thanksgiving%20Pumpkins/images/pumpkins_1.jpg" width="240"><br><b>Thanksgiving Pumpkins on Tall Yard Stakes</b></a></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="3D%20Designs/Halloween%20Bookmarks"><img src="3D%20Designs/Halloween%20Bookmarks/images/both_print_1.jpg" width="240"><br><b>Halloween Bookmarks</b></a></td>
-<td align="center" width="33%"><a href="3D%20Designs/Halloween%20Hot%20Shoe%20Covers"><img src="3D%20Designs/Halloween%20Hot%20Shoe%20Covers/images/alien.png" width="240"><br><b>Halloween Hot Shoe Covers</b></a></td>
+<td align="center" width="33%"><a href="3D%20Designs/Gift%20Box%20Planter%20Shell"><img src="3D%20Designs/Gift%20Box%20Planter%20Shell/images/with_tree_front.jpg" width="240"><br><b>Gift Box Planter Shell: Christmas Pot Cover</b></a></td>
+<td align="center" width="33%"><a href="3D%20Designs/Tiered%20Christmas%20Trees"><img src="3D%20Designs/Tiered%20Christmas%20Trees/images/three_trees.jpg" width="240"><br><b>Tiered Christmas Trees: Star Trees in 3 Sizes</b></a></td>
+<td align="center" width="33%"><a href="3D%20Designs/Christmas%20Picture%20Frame"><img src="3D%20Designs/Christmas%20Picture%20Frame/images/front.jpg" width="240"><br><b>Christmas Picture Frame 5x7 with Stand, Multicolor</b></a></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="3D%20Designs/Halloween%20Bookmarks"><img src="3D%20Designs/Halloween%20Bookmarks/images/both_print_1.jpg" width="240"><br><b>Halloween Bookmarks: Dracula and Edgar Allan Poe (3-color inlay)</b></a></td>
+<td align="center" width="33%"><a href="3D%20Designs/Halloween%20Hot%20Shoe%20Covers"><img src="3D%20Designs/Halloween%20Hot%20Shoe%20Covers/images/alien.png" width="240"><br><b>Halloween Hot Shoe Covers: Alien and Robot (with fit gauge)</b></a></td>
 <td align="center" width="33%"><a href="3D%20Designs/Standing%20Grey%20Alien"><img src="3D%20Designs/Standing%20Grey%20Alien/images/alien.png" width="240"><br><b>Standing Grey Alien</b></a></td>
 </tr>
 <tr>

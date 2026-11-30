@@ -2,6 +2,8 @@
 
 ![Happy Thanksgiving Yard Sign with Turkey](images/with_pumpkins_1.jpg)
 
+**Also on MakerWorld:** [Happy Thanksgiving Yard Sign with Turkey](https://makerworld.com/en/models/3647661-happy-thanksgiving-yard-sign-with-turkey)
+
 A Thanksgiving yard sign: **HAPPY THANKSGIVING** in chunky lettering beside
 a fanned-tail turkey, raised orange on a brown board, on two push-in ground
 stakes.
@@ -11,9 +13,10 @@ together. Each piece fits a 230 mm bed, so any printer with a 256 mm bed will
 do, but only with the prime tower turned off (see Printing). The joins wind
 between the letters, so no letter is ever cut in two.
 
-The photos also show the companion **Thanksgiving Pumpkins**, a separate
-model: two flat pumpkins on tall stakes that stand behind the sign and show
-above it.
+The photos also show the companion
+[Thanksgiving Pumpkins](https://makerworld.com/en/models/3586430-thanksgiving-pumpkins-on-tall-yard-stakes),
+a separate model: two flat pumpkins on tall stakes that stand behind the sign
+and show above it.
 
 ## Files
 

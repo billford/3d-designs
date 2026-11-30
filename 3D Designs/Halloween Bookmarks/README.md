@@ -1,8 +1,8 @@
 # Halloween Bookmarks
 
-![Halloween Bookmarks](images/both_print_1.jpg)
+![Halloween Bookmarks: Dracula and Edgar Allan Poe (3-color inlay)](images/both_print_1.jpg)
 
-**Also on MakerWorld:** [Halloween Bookmarks](https://makerworld.com/en/models/3403477-halloween-bookmarks-dracula-and-poe)
+**Also on MakerWorld:** [Halloween Bookmarks: Dracula and Edgar Allan Poe (3-color inlay)](https://makerworld.com/en/models/3403477-halloween-bookmarks-dracula-and-poe)
 
 Two flat, three-colour bookmarks with a gothic-arch top and a tassel hole:
 
