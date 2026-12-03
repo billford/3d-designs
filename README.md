@@ -35,12 +35,17 @@ the way it is**.
 <td align="center" width="33%"><a href="3D%20Designs/Christmas%20Picture%20Frame"><img src="3D%20Designs/Christmas%20Picture%20Frame/images/front.jpg" width="240"><br><b>Christmas Picture Frame 5x7 with Stand, Multicolor</b></a></td>
 </tr>
 <tr>
+<td align="center" width="33%"><a href="3D%20Designs/Sci-Fi%20Visor%20Bookmark"><img src="3D%20Designs/Sci-Fi%20Visor%20Bookmark/images/visor_in_book.jpg" width="240"><br><b>Sci-Fi Visor Bookmark, Multicolor, No Supports</b></a></td>
+<td align="center" width="33%"><a href="3D%20Designs/Falling%20Knight"><img src="3D%20Designs/Falling%20Knight/images/knight_1.jpg" width="240"><br><b>Falling Chess Knight, Cartoon Figure, No Supports</b></a></td>
+<td align="center" width="33%"><a href="3D%20Designs/Flushed%20Bathroom%20Switch%20Plate"><img src="3D%20Designs/Flushed%20Bathroom%20Switch%20Plate/images/flushed_1.jpg" width="240"><br><b>Flushed? Bathroom Switch Plate, 2-Gang Decora</b></a></td>
+</tr>
+<tr>
 <td align="center" width="33%"><a href="3D%20Designs/Halloween%20Bookmarks"><img src="3D%20Designs/Halloween%20Bookmarks/images/both_print_1.jpg" width="240"><br><b>Halloween Bookmarks: Dracula and Edgar Allan Poe (3-color inlay)</b></a></td>
-<td align="center" width="33%"><a href="3D%20Designs/Halloween%20Hot%20Shoe%20Covers"><img src="3D%20Designs/Halloween%20Hot%20Shoe%20Covers/images/alien.png" width="240"><br><b>Halloween Hot Shoe Covers: Alien and Robot (with fit gauge)</b></a></td>
+<td align="center" width="33%"><a href="3D%20Designs/Halloween%20Hot%20Shoe%20Covers"><img src="3D%20Designs/Halloween%20Hot%20Shoe%20Covers/images/alien_green.jpg" width="240"><br><b>Halloween Hot Shoe Covers: Alien and Robot (with fit gauge)</b></a></td>
 <td align="center" width="33%"><a href="3D%20Designs/Standing%20Grey%20Alien"><img src="3D%20Designs/Standing%20Grey%20Alien/images/alien.png" width="240"><br><b>Standing Grey Alien</b></a></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="3D%20Designs/UFO%20Saucers"><img src="3D%20Designs/UFO%20Saucers/images/classic.png" width="240"><br><b>UFO Saucers</b></a></td>
+<td align="center" width="33%"><a href="3D%20Designs/UFO%20Saucers"><img src="3D%20Designs/UFO%20Saucers/images/ufo_lens_1.jpg" width="240"><br><b>UFO Saucers</b></a></td>
 <td align="center" width="33%"><a href="3D%20Designs/Saucer%20Turntable%20Topper"><img src="3D%20Designs/Saucer%20Turntable%20Topper/images/topper.png" width="240"><br><b>Saucer Turntable Topper</b></a></td>
 <td align="center" width="33%"><a href="3D%20Designs/Halloween%20Bokeh%20Masks"><img src="3D%20Designs/Halloween%20Bokeh%20Masks/images/gauge.png" width="240"><br><b>Halloween Bokeh Masks</b></a></td>
 </tr>

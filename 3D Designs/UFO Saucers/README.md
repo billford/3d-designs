@@ -1,6 +1,6 @@
 # UFO Saucers
 
-![UFO Saucers](images/classic.png)
+![UFO Saucers](images/ufo_lens_1.jpg)
 
 Three 150 mm flying saucers, made as photography props. Pick one:
 

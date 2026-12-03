@@ -24,7 +24,8 @@ CATEGORY = {
     "Haunted Tree Self-Watering Planter": "Planter", "Gift Box Planter Shell": "Planter",
     "Pumpkin Sign": "Yard sign", "Thanksgiving Sign": "Yard sign", "Thanksgiving Pumpkins": "Yard sign",
     "Tiered Christmas Trees": "Holiday decor", "Christmas Picture Frame": "Holiday decor",
-    "Dragon Egg Box": "Gift box", "Halloween Bookmarks": "Bookmark", "Scarlet B Pendant": "Jewelry",
+    "Dragon Egg Box": "Gift box", "Halloween Bookmarks": "Bookmark", "Sci-Fi Visor Bookmark": "Bookmark",
+    "Flushed Bathroom Switch Plate": "Switch plate", "Falling Knight": "Figurine", "Scarlet B Pendant": "Jewelry",
 }
 DEFAULT_CATEGORY = "Photo prop"
 
