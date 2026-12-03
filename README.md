@@ -42,21 +42,7 @@ the way it is**.
 <tr>
 <td align="center" width="33%"><a href="3D%20Designs/Halloween%20Bookmarks"><img src="3D%20Designs/Halloween%20Bookmarks/images/both_print_1.jpg" width="240"><br><b>Halloween Bookmarks: Dracula and Edgar Allan Poe (3-color inlay)</b></a></td>
 <td align="center" width="33%"><a href="3D%20Designs/Halloween%20Hot%20Shoe%20Covers"><img src="3D%20Designs/Halloween%20Hot%20Shoe%20Covers/images/alien_green.jpg" width="240"><br><b>Halloween Hot Shoe Covers: Alien and Robot (with fit gauge)</b></a></td>
-<td align="center" width="33%"><a href="3D%20Designs/Standing%20Grey%20Alien"><img src="3D%20Designs/Standing%20Grey%20Alien/images/alien.png" width="240"><br><b>Standing Grey Alien</b></a></td>
-</tr>
-<tr>
 <td align="center" width="33%"><a href="3D%20Designs/UFO%20Saucers"><img src="3D%20Designs/UFO%20Saucers/images/ufo_lens_1.jpg" width="240"><br><b>UFO Saucers</b></a></td>
-<td align="center" width="33%"><a href="3D%20Designs/Saucer%20Turntable%20Topper"><img src="3D%20Designs/Saucer%20Turntable%20Topper/images/topper.png" width="240"><br><b>Saucer Turntable Topper</b></a></td>
-<td align="center" width="33%"><a href="3D%20Designs/Halloween%20Bokeh%20Masks"><img src="3D%20Designs/Halloween%20Bokeh%20Masks/images/gauge.png" width="240"><br><b>Halloween Bokeh Masks</b></a></td>
-</tr>
-<tr>
-<td align="center" width="33%"><a href="3D%20Designs/Stick%20Figure%20Props"><img src="3D%20Designs/Stick%20Figure%20Props/images/block_base.png" width="240"><br><b>Stick Figure Props</b></a></td>
-<td align="center" width="33%"><a href="3D%20Designs/Scarlet%20B%20Pendant"><img src="3D%20Designs/Scarlet%20B%20Pendant/images/scarlet_b.png" width="240"><br><b>Scarlet B Pendant</b></a></td>
-<td align="center" width="33%"><a href="3D%20Designs/Crop%20Circle%20Photo%20Floor"><img src="3D%20Designs/Crop%20Circle%20Photo%20Floor/images/grass_wall.png" width="240"><br><b>Crop Circle Photo Floor</b></a></td>
-</tr>
-<tr>
-<td align="center" width="33%"><a href="3D%20Designs/WiFi%20Sign"><img src="3D%20Designs/WiFi%20Sign/images/wifi_sign_example.png" width="240"><br><b>WiFi Sign</b></a></td>
-<td align="center" width="33%"><a href="3D%20Designs/Window%20Frame%20Prop"><img src="3D%20Designs/Window%20Frame%20Prop/images/window_frame.png" width="240"><br><b>Window Frame Prop</b></a></td>
 </tr>
 </table>
 
