@@ -40,8 +40,11 @@ the way it is**.
 <td align="center" width="33%"><a href="3D%20Designs/Flushed%20Bathroom%20Switch%20Plate"><img src="3D%20Designs/Flushed%20Bathroom%20Switch%20Plate/images/flushed_1.jpg" width="240"><br><b>Flushed? Bathroom Switch Plate, 2-Gang Decora</b></a></td>
 </tr>
 <tr>
+<td align="center" width="33%"><a href="3D%20Designs/Creepy%20ESP32%20Case"><img src="3D%20Designs/Creepy%20ESP32%20Case/images/hand_box_3.jpg" width="240"><br><b>Creepy ESP32 Case, Skeleton Hand Lid, Snap-Fit</b></a></td>
 <td align="center" width="33%"><a href="3D%20Designs/Halloween%20Bookmarks"><img src="3D%20Designs/Halloween%20Bookmarks/images/both_print_1.jpg" width="240"><br><b>Halloween Bookmarks: Dracula and Edgar Allan Poe (3-color inlay)</b></a></td>
 <td align="center" width="33%"><a href="3D%20Designs/Halloween%20Hot%20Shoe%20Covers"><img src="3D%20Designs/Halloween%20Hot%20Shoe%20Covers/images/alien_green.jpg" width="240"><br><b>Halloween Hot Shoe Covers: Alien and Robot (with fit gauge)</b></a></td>
+</tr>
+<tr>
 <td align="center" width="33%"><a href="3D%20Designs/UFO%20Saucers"><img src="3D%20Designs/UFO%20Saucers/images/ufo_lens_1.jpg" width="240"><br><b>UFO Saucers</b></a></td>
 </tr>
 </table>
