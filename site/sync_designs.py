@@ -25,7 +25,7 @@ CATEGORY = {
     "Pumpkin Sign": "Yard sign", "Thanksgiving Sign": "Yard sign", "Thanksgiving Pumpkins": "Yard sign",
     "Tiered Christmas Trees": "Holiday decor", "Christmas Picture Frame": "Holiday decor",
     "Dragon Egg Box": "Gift box", "Halloween Bookmarks": "Bookmark", "Sci-Fi Visor Bookmark": "Bookmark",
-    "Flushed Bathroom Switch Plate": "Switch plate", "Falling Knight": "Figurine", "Scarlet B Pendant": "Jewelry",
+    "Flushed Bathroom Switch Plate": "Switch plate", "Falling Knight": "Figurine", "Creepy ESP32 Case": "Electronics case", "Scarlet B Pendant": "Jewelry",
 }
 DEFAULT_CATEGORY = "Photo prop"
 

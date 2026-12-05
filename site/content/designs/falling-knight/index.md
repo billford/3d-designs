@@ -1,6 +1,6 @@
 ---
 title: "Falling Chess Knight, Cartoon Figure, No Supports"
-date: "2026-12-01T00:00:00Z"
+date: "2026-12-03T18:19:17-05:00"
 folder: "Falling Knight"
 category: "Figurine"
 cover: "knight_1.jpg"

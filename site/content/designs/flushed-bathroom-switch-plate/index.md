@@ -1,6 +1,6 @@
 ---
 title: "Flushed? Bathroom Switch Plate, 2-Gang Decora"
-date: "2026-12-01T00:00:00Z"
+date: "2026-12-03T18:19:17-05:00"
 folder: "Flushed Bathroom Switch Plate"
 category: "Switch plate"
 cover: "flushed_1.jpg"

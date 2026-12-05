@@ -1,6 +1,6 @@
 ---
 title: "Sci-Fi Visor Bookmark, Multicolor, No Supports"
-date: "2026-12-01T00:00:00Z"
+date: "2026-12-03T18:19:17-05:00"
 folder: "Sci-Fi Visor Bookmark"
 category: "Bookmark"
 cover: "visor_in_book.jpg"
