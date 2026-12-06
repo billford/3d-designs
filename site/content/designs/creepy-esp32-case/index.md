@@ -8,3 +8,5 @@ makerworld: "https://makerworld.com/en/models/3754720-creepy-esp32-case-skeleton
 summary: "A snap-shut case for a small ESP32 board (about 70 \u00d7 28 mm, USB-C on one end), with a skeletal hand clawing its way up out of the lid through a ring of broken shards. No screws, no glue, no supports."
 hook: "A snap-shut case for a small ESP32 board (about 70 \u00d7 28 mm, USB-C on one end), with a skeletal hand clawing..."
 ---
+
+I posted pictures of some wildly abused ESP32 boards on Facebook. Some people were quite concerned for the health of the boards (rightfully so). To make them feel better, I designed these little coffin boxes for them. I think that'll make the people feel better for the boards. Right? Right?
