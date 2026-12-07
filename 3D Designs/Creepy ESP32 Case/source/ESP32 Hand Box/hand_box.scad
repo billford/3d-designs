@@ -217,6 +217,12 @@ curl = [[8, 30, 42], [0, 28, 42], [12, 34, 42], [18, 36, 41]];
 phal = [[10, 7, 6], [11.5, 8, 6.5], [10.5, 7.5, 6], [8.5, 6, 5]] * hs;
 r_meta = 1.7 * hs; r_ph = [1.5, 1.35, 1.2] * hs; r_tip = 0.6;
 knob = 1.3;                                         // joint radius / bone radius
+web_r = 0.75 * r_meta;                              // palm web half-thickness: bones stand ~0.4 proud
+// metacarpal gap = root spacing + spread * t - 2 r_meta; web up to where it is
+// 1.2 mm plus a margin, so no sub-1.2 slot is ever printed between them
+web_gap = 1.2 + 0.4;
+web_t = max([for (i = [0:2]) let(d0 = finger_x0[i + 1] - finger_x0[i], d1 = finger_x1[i + 1] - finger_x1[i])
+    (2 * r_meta + web_gap - d0) / (d1 - d0)]);
 
 function dir(s, c) = let(v = [tan(s), -tan(c), 1]) v / norm(v);
 function lean(v) = acos(v[2] / norm(v));
@@ -250,13 +256,24 @@ module hand() {
         for (sx = [-5.5, 5.5] * hs) translate([hc[0] + sx, wy + 0.5, z_meta - 0.5]) sphere(2.0 * hs);
     }
     for (sx = [-4, 0, 4] * hs) joint([hc[0] + sx, wy + 1.2 * hs, z_meta - 1.5 * hs], 1.6 * hs);
+    // the palm: a web between neighboring metacarpals, up to where their gap
+    // reaches the 1.2 mm minimum. Without it they left the wrist block almost
+    // touching (0.01-0.6 mm gaps for ~6 mm), four thin rods with a notch at
+    // each root, and a third print's middle finger worked loose there
+    // (2026-12-06). Thinner than the bones, so they still stand proud of it.
+    for (i = [0:2]) hull() for (k = [i, i + 1], t = [0, web_t]) let(p = k0(k) + (k1(k) - k0(k)) * t)
+        translate(p) sphere(web_r);
     // four fingers
     for (i = [0:3]) {
         bone(k0(i), k1(i), r_meta, r_meta);
         joint(k1(i), r_meta * knob, k1(i) - k0(i));
         pts = chain(k1(i), i, 0);
         for (j = [0:2]) {
-            bone(pts[j], pts[j + 1], r_ph[j], j == 2 ? r_tip : r_ph[j + 1]);
+            // the proximal phalanx starts as thick as the metacarpal: its root
+            // carries the whole finger's bending load, and at r_ph[0] it was a
+            // 6.8 mm2 neck on a 15 mm2 knuckle. A fourth print's ring finger
+            // snapped off right there (2026-12-06).
+            bone(pts[j], pts[j + 1], j == 0 ? r_meta : r_ph[j], j == 2 ? r_tip : r_ph[j + 1]);
             if (j < 2) joint(pts[j + 1], r_ph[j + 1] * knob, pts[j + 1] - pts[j]);
         }
     }
@@ -294,6 +311,10 @@ assert(lean([0, back, fore_h]) <= overhang_limit - 2, "the forearm leans too far
 for (s = shards) assert(atan(shard_lean / s[1]) <= overhang_limit - 2, "a shard leans too far");
 // knuckles far enough apart to stay separate (1.2 mm gap minimum)
 for (i = [0:2]) assert(finger_x1[i + 1] - finger_x1[i] - 2 * r_meta * knob >= 1.2, "knuckles merge");
+// above the palm web the metacarpals are at least 1.2 mm apart (2026-12-06)
+for (i = [0:2]) assert(finger_x0[i + 1] - finger_x0[i] + (finger_x1[i + 1] - finger_x1[i] - finger_x0[i + 1] + finger_x0[i]) * web_t
+    - 2 * r_meta >= 1.2, "metacarpals closer than 1.2 mm above the palm web");
+assert(web_t < 0.8, str("the palm web covers ", web_t * 100, "% of the metacarpals: spread the knuckles"));
 // the shards and the forearm's foot stay clear of the tongues' slots
 assert(min(hc[1], lid[1] - hc[1]) - (shard_r[1] + shard_lean) * hs >= tongue_b + slot + 1.2,
        "the shards land on a tongue slot");
