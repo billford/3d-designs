@@ -1,0 +1,197 @@
+{
+ "Christmas Picture Frame": {
+  "back.stl": {"scad": "source/Christmas Picture Frame/frame.scad", "part": "back"},
+  "back_mark_red.stl": {"scad": "source/Christmas Picture Frame/frame.scad", "part": "back_mark_red"},
+  "back_mark_silver.stl": {"scad": "source/Christmas Picture Frame/frame.scad", "part": "back_mark_silver"},
+  "frame_green.stl": {"scad": "source/Christmas Picture Frame/frame.scad", "part": "frame_green"},
+  "frame_red.stl": {"scad": "source/Christmas Picture Frame/frame.scad", "part": "frame_red"},
+  "frame_white.stl": {"scad": "source/Christmas Picture Frame/frame.scad", "part": "frame_white"},
+  "stand.stl": {"scad": "source/Christmas Picture Frame/frame.scad", "part": "stand"}
+ },
+ "Creepy ESP32 Case": {
+  "base.stl": {"scad": "source/ESP32 Hand Box/hand_box.scad", "part": "base"},
+  "base_mark_red.stl": {"scad": "source/ESP32 Hand Box/hand_box.scad", "part": "base_mark_red"},
+  "base_mark_silver.stl": {"scad": "source/ESP32 Hand Box/hand_box.scad", "part": "base_mark_silver"},
+  "lid.stl": {"scad": "source/ESP32 Hand Box/hand_box.scad", "part": "lid"},
+  "lid_hand.stl": {"scad": "source/ESP32 Hand Box/hand_box.scad", "part": "lid_hand"}
+ },
+ "Cthulhu Self-Watering Planter": {
+  "planter_dipstick.stl": {"scad": "source/Self-Watering Planter/planter.scad", "part": "dipstick"},
+  "planter_pot.stl": {"scad": "source/Self-Watering Planter/planter.scad", "part": "pot"},
+  "planter_shell.stl": {"scad": "source/Self-Watering Planter/planter.scad", "part": "shell", "clean": "source/Self-Watering Planter/clean_mesh.py"},
+  "planter_shell_mark_red.stl": {"scad": "source/Self-Watering Planter/planter.scad", "part": "shell_mark_red"},
+  "planter_shell_mark_silver.stl": {"scad": "source/Self-Watering Planter/planter.scad", "part": "shell_mark_silver"}
+ },
+ "Dracula Self-Watering Planter": {
+  "dracula_black.stl": {"scad": "source/Self-Watering Planter/dracula.scad", "part": "dracula_black", "clean": "source/Self-Watering Planter/clean_mesh.py"},
+  "dracula_mark_red.stl": {"scad": "source/Self-Watering Planter/dracula.scad", "part": "dracula_mark_red"},
+  "dracula_mark_silver.stl": {"scad": "source/Self-Watering Planter/dracula.scad", "part": "dracula_mark_silver"},
+  "dracula_white.stl": {"scad": "source/Self-Watering Planter/dracula.scad", "part": "dracula_white", "clean": "source/Self-Watering Planter/clean_mesh.py"},
+  "planter_dipstick.stl": {"scad": "source/Self-Watering Planter/planter.scad", "part": "dipstick"},
+  "planter_pot.stl": {"scad": "source/Self-Watering Planter/planter.scad", "part": "pot"}
+ },
+ "Dragon Egg Box": {
+  "box_base.stl": {"scad": "source/Dragon Egg Box/dragon_egg_box.scad", "part": "base", "run": ["source/Dragon Egg Box/box.py"]},
+  "box_lid.stl": {"scad": "source/Dragon Egg Box/dragon_egg_box.scad", "part": "lid", "run": ["source/Dragon Egg Box/box.py"]}
+ },
+ "Falling Knight": {
+  "falling_knight.stl": {"scad": "source/Falling Knight/knight.scad", "part": "knight"},
+  "falling_knight_mark_red.stl": {"scad": "source/Falling Knight/knight.scad", "part": "knight_mark_red"},
+  "falling_knight_mark_silver.stl": {"scad": "source/Falling Knight/knight.scad", "part": "knight_mark_silver"},
+  "falling_tile.stl": {"scad": "source/Falling Knight/knight.scad", "part": "tile"},
+  "falling_tile_dark.stl": {"scad": "source/Falling Knight/knight.scad", "part": "tile_dark"}
+ },
+ "Flushed Bathroom Switch Plate": {
+  "flushed_body.stl": {"scad": "source/Flushed Switch Plate/switchplate.scad", "part": "body"},
+  "flushed_bubbles.stl": {"scad": "source/Flushed Switch Plate/switchplate.scad", "part": "bubbles"},
+  "flushed_gauge.stl": {"scad": "source/Flushed Switch Plate/switchplate.scad", "part": "gauge"},
+  "flushed_mark_red.stl": {"scad": "source/Flushed Switch Plate/switchplate.scad", "part": "mark_red"},
+  "flushed_mark_silver.stl": {"scad": "source/Flushed Switch Plate/switchplate.scad", "part": "mark_silver"},
+  "flushed_text.stl": {"scad": "source/Flushed Switch Plate/switchplate.scad", "part": "text"}
+ },
+ "Gift Box Planter Shell": {
+  "present_box.stl": {"scad": "source/Gift Box Planter Shell/present.scad", "part": "present_box"},
+  "present_mark_red.stl": {"scad": "source/Gift Box Planter Shell/present.scad", "part": "present_mark_red"},
+  "present_mark_silver.stl": {"scad": "source/Gift Box Planter Shell/present.scad", "part": "present_mark_silver"},
+  "present_ribbon.stl": {"scad": "source/Gift Box Planter Shell/present.scad", "part": "present_ribbon"}
+ },
+ "Halloween Bookmarks": {
+  "dracula/dracula_bone.stl": {"run": ["source/dracula.py", "--scad"], "scad": "source/out/dracula.scad", "part": "bone", "tol": 3},
+  "dracula/dracula_purple.stl": {"run": ["source/dracula.py", "--scad"], "scad": "source/out/dracula.scad", "part": "purple", "tol": 3},
+  "dracula/dracula_red.stl": {"run": ["source/dracula.py", "--scad"], "scad": "source/out/dracula.scad", "part": "red", "tol": 3},
+  "poe/poe_bone.stl": {"run": ["source/poe.py", "--scad"], "scad": "source/out/poe.scad", "part": "bone", "tol": 3},
+  "poe/poe_purple.stl": {"run": ["source/poe.py", "--scad"], "scad": "source/out/poe.scad", "part": "purple", "tol": 3},
+  "poe/poe_red.stl": {"run": ["source/poe.py", "--scad"], "scad": "source/out/poe.scad", "part": "red", "tol": 3}
+ },
+ "Halloween Hot Shoe Covers": {
+  "alien/alien_accent.stl": {"scad": "hotshoe.scad", "who": "alien", "part": "accent"},
+  "alien/alien_body.stl": {"scad": "hotshoe.scad", "who": "alien", "part": "body"},
+  "alien/alien_display_accent.stl": {"scad": "hotshoe.scad", "who": "alien", "part": "display_accent"},
+  "alien/alien_display_body.stl": {"scad": "hotshoe.scad", "who": "alien", "part": "display_body"},
+  "alien/alien_single.stl": {"scad": "hotshoe.scad", "who": "alien", "part": "single"},
+  "gauge.stl": {"scad": "hotshoe.scad", "part": "gauge"},
+  "robot/robot_accent.stl": {"scad": "hotshoe.scad", "who": "robot", "part": "accent"},
+  "robot/robot_body.stl": {"scad": "hotshoe.scad", "who": "robot", "part": "body"},
+  "robot/robot_display.stl": {"scad": "hotshoe.scad", "who": "robot", "part": "display"},
+  "robot/robot_display_accent.stl": {"scad": "hotshoe.scad", "who": "robot", "part": "display_accent"},
+  "robot/robot_display_body.stl": {"scad": "hotshoe.scad", "who": "robot", "part": "display_body"},
+  "robot/robot_single.stl": {"scad": "hotshoe.scad", "who": "robot", "part": "single"}
+ },
+ "Haunted Tree Self-Watering Planter": {
+  "planter_dipstick.stl": {"scad": "source/Self-Watering Planter/planter.scad", "part": "dipstick"},
+  "planter_pot.stl": {"scad": "source/Self-Watering Planter/planter.scad", "part": "pot"},
+  "tree.stl": {"scad": "source/Self-Watering Planter/tree.scad", "part": "tree", "clean": "source/Self-Watering Planter/clean_mesh.py"},
+  "tree_mark_red.stl": {"scad": "source/Self-Watering Planter/tree.scad", "part": "tree_mark_red"},
+  "tree_mark_silver.stl": {"scad": "source/Self-Watering Planter/tree.scad", "part": "tree_mark_silver"}
+ },
+ "Poe Switch Plate": {
+  "poe_bone.stl": {"scad": "source/Poe Switch Plate/switchplate.scad", "part": "bone"},
+  "poe_coat.stl": {"scad": "source/Poe Switch Plate/switchplate.scad", "part": "coat"},
+  "poe_gauge.stl": {"scad": "source/Poe Switch Plate/switchplate.scad", "part": "gauge"},
+  "poe_mark_silver.stl": {"scad": "source/Poe Switch Plate/switchplate.scad", "part": "mark_silver"},
+  "poe_red.stl": {"scad": "source/Poe Switch Plate/switchplate.scad", "part": "red"}
+ },
+ "Pumpkin Sign": {
+  "sign_1.stl": {"scad": "source/Pumpkin Sign/sign.scad", "part": "sign_1"},
+  "sign_1_art.stl": {"scad": "source/Pumpkin Sign/sign.scad", "part": "sign_1_art"},
+  "sign_1_board.stl": {"scad": "source/Pumpkin Sign/sign.scad", "part": "sign_1_board"},
+  "sign_2.stl": {"scad": "source/Pumpkin Sign/sign.scad", "part": "sign_2"},
+  "sign_2_art.stl": {"scad": "source/Pumpkin Sign/sign.scad", "part": "sign_2_art"},
+  "sign_2_board.stl": {"scad": "source/Pumpkin Sign/sign.scad", "part": "sign_2_board"},
+  "sign_3.stl": {"scad": "source/Pumpkin Sign/sign.scad", "part": "sign_3"},
+  "sign_3_art.stl": {"scad": "source/Pumpkin Sign/sign.scad", "part": "sign_3_art"},
+  "sign_3_board.stl": {"scad": "source/Pumpkin Sign/sign.scad", "part": "sign_3_board"},
+  "sign_3_mark_red.stl": {"scad": "source/Pumpkin Sign/sign.scad", "part": "sign_3_mark_red"},
+  "sign_3_mark_silver.stl": {"scad": "source/Pumpkin Sign/sign.scad", "part": "sign_3_mark_silver"},
+  "stakes.stl": {"scad": "source/Pumpkin Sign/sign.scad", "part": "stakes"}
+ },
+ "Sci-Fi Visor Bookmark": {
+  "visor_black.stl": {"scad": "source/Visor Bookmark/visor.scad", "part": "visor_black"},
+  "visor_gold.stl": {"scad": "source/Visor Bookmark/visor.scad", "part": "visor_gold"},
+  "visor_mark_red.stl": {"scad": "source/Visor Bookmark/visor.scad", "part": "visor_mark_red"},
+  "visor_mark_silver.stl": {"scad": "source/Visor Bookmark/visor.scad", "part": "visor_mark_silver"},
+  "visor_silver.stl": {"scad": "source/Visor Bookmark/visor.scad", "part": "visor_silver"}
+ },
+ "Sherlock Double Switch Plate": {
+  "sherlock_double_body.stl": {"scad": "source/Sherlock Double Switch Plate/switchplate.scad", "part": "body"},
+  "sherlock_double_bone.stl": {"scad": "source/Sherlock Double Switch Plate/switchplate.scad", "part": "bone"},
+  "sherlock_double_gauge.stl": {"scad": "source/Sherlock Double Switch Plate/switchplate.scad", "part": "gauge"},
+  "sherlock_double_mark_silver.stl": {"scad": "source/Sherlock Double Switch Plate/switchplate.scad", "part": "mark_silver"},
+  "sherlock_double_red.stl": {"scad": "source/Sherlock Double Switch Plate/switchplate.scad", "part": "red"}
+ },
+ "Sherlock Switch Plate": {
+  "sherlock_body.stl": {"scad": "source/Sherlock Switch Plate/switchplate.scad", "part": "body"},
+  "sherlock_bone.stl": {"scad": "source/Sherlock Switch Plate/switchplate.scad", "part": "bone"},
+  "sherlock_gauge.stl": {"scad": "source/Sherlock Switch Plate/switchplate.scad", "part": "gauge"},
+  "sherlock_mark_silver.stl": {"scad": "source/Sherlock Switch Plate/switchplate.scad", "part": "mark_silver"},
+  "sherlock_red.stl": {"scad": "source/Sherlock Switch Plate/switchplate.scad", "part": "red"}
+ },
+ "Thanksgiving Pumpkins": {
+  "pumpkin_1.stl": {"scad": "source/pumpkins.scad", "part": "pumpkin_1"},
+  "pumpkin_1_art.stl": {"scad": "source/pumpkins.scad", "part": "pumpkin_1_art"},
+  "pumpkin_1_board.stl": {"scad": "source/pumpkins.scad", "part": "pumpkin_1_board"},
+  "pumpkin_2.stl": {"scad": "source/pumpkins.scad", "part": "pumpkin_2"},
+  "pumpkin_2_art.stl": {"scad": "source/pumpkins.scad", "part": "pumpkin_2_art"},
+  "pumpkin_2_board.stl": {"scad": "source/pumpkins.scad", "part": "pumpkin_2_board"},
+  "stake_lower.stl": {"scad": "source/pumpkins.scad", "part": "stake_lower"},
+  "stake_upper.stl": {"scad": "source/pumpkins.scad", "part": "stake_upper"},
+  "stakes.stl": {"scad": "source/pumpkins.scad", "part": "stakes"}
+ },
+ "Thanksgiving Sign": {
+  "sign_1.stl": {"scad": "source/Thanksgiving Sign/sign.scad", "part": "sign_1"},
+  "sign_1_art.stl": {"scad": "source/Thanksgiving Sign/sign.scad", "part": "sign_1_art"},
+  "sign_1_board.stl": {"scad": "source/Thanksgiving Sign/sign.scad", "part": "sign_1_board"},
+  "sign_2.stl": {"scad": "source/Thanksgiving Sign/sign.scad", "part": "sign_2"},
+  "sign_2_art.stl": {"scad": "source/Thanksgiving Sign/sign.scad", "part": "sign_2_art"},
+  "sign_2_board.stl": {"scad": "source/Thanksgiving Sign/sign.scad", "part": "sign_2_board"},
+  "sign_3.stl": {"scad": "source/Thanksgiving Sign/sign.scad", "part": "sign_3"},
+  "sign_3_art.stl": {"scad": "source/Thanksgiving Sign/sign.scad", "part": "sign_3_art"},
+  "sign_3_board.stl": {"scad": "source/Thanksgiving Sign/sign.scad", "part": "sign_3_board"},
+  "sign_3_mark_red.stl": {"scad": "source/Thanksgiving Sign/sign.scad", "part": "sign_3_mark_red"},
+  "sign_3_mark_silver.stl": {"scad": "source/Thanksgiving Sign/sign.scad", "part": "sign_3_mark_silver"},
+  "stakes.stl": {"scad": "source/Thanksgiving Sign/sign.scad", "part": "stakes"}
+ },
+ "Tiered Christmas Trees": {
+  "star_large.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "star_large"},
+  "star_medium.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "star_medium"},
+  "star_small.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "star_small"},
+  "stars_plate.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "stars_plate"},
+  "tree_large_green.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "tree_large_green"},
+  "tree_large_mark_red.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "tree_large_mark_red"},
+  "tree_large_mark_silver.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "tree_large_mark_silver"},
+  "tree_large_red.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "tree_large_red"},
+  "tree_medium_green.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "tree_medium_green"},
+  "tree_medium_mark_red.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "tree_medium_mark_red"},
+  "tree_medium_mark_silver.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "tree_medium_mark_silver"},
+  "tree_medium_red.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "tree_medium_red"},
+  "tree_small_green.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "tree_small_green"},
+  "tree_small_mark_red.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "tree_small_mark_red"},
+  "tree_small_mark_silver.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "tree_small_mark_silver"},
+  "tree_small_red.stl": {"scad": "source/Tiered Christmas Trees/trees.scad", "part": "tree_small_red"}
+ },
+ "Twisty Cookies": {
+  "cookies_cream.stl": {"scad": "source/Twisty Cookies/cookies.scad", "part": "cream"},
+  "cookies_wafer.stl": {"scad": "source/Twisty Cookies/cookies.scad", "part": "wafer"}
+ },
+ "UFO Saucers": {
+  "classic/ufo_body.stl": {"scad": "source/ufo.scad", "part": "body"},
+  "classic/ufo_dome.stl": {"scad": "source/ufo.scad", "part": "dome"},
+  "lens/ufo_lens_lower.stl": {"scad": "source/ufo_lens.scad", "part": "lower"},
+  "lens/ufo_lens_porthole_lens.stl": {"scad": "source/ufo_lens.scad", "part": "porthole_lens"},
+  "lens/ufo_lens_porthole_shade.stl": {"scad": "source/ufo_lens.scad", "part": "porthole_shade"},
+  "lens/ufo_lens_rim.stl": {"scad": "source/ufo_lens.scad", "part": "rim"},
+  "lens/ufo_lens_upper.stl": {"scad": "source/ufo_lens.scad", "part": "upper"},
+  "sleek/ufo_sleek.stl": {"scad": "source/ufo_sleek.scad", "part": "shell"}
+ },
+ "Wolf Fidget": {
+  "wolf_amber.stl": {"scad": "source/Wolf Fidget/wolf_fidget.scad", "part": "amber"},
+  "wolf_base.stl": {"scad": "source/Wolf Fidget/wolf_fidget.scad", "part": "base"},
+  "wolf_black.stl": {"scad": "source/Wolf Fidget/wolf_fidget.scad", "part": "black"},
+  "wolf_cap.stl": {"scad": "source/Wolf Fidget/wolf_fidget.scad", "part": "cap"},
+  "wolf_cap_plain.stl": {"scad": "source/Wolf Fidget/wolf_fidget.scad", "part": "cap_plain"},
+  "wolf_cream.stl": {"scad": "source/Wolf Fidget/wolf_fidget.scad", "part": "cream"},
+  "wolf_discs.stl": {"scad": "source/Wolf Fidget/wolf_fidget.scad", "part": "discs"},
+  "wolf_mark_red.stl": {"scad": "source/Wolf Fidget/wolf_fidget.scad", "part": "wolf_mark_red"},
+  "wolf_mark_silver.stl": {"scad": "source/Wolf Fidget/wolf_fidget.scad", "part": "wolf_mark_silver"}
+ }
+}

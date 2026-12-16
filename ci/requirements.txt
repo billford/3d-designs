@@ -1,0 +1,5 @@
+# clean_mesh.py gives a different mesh in manifold3d 4: keep the version the STLs were made with
+manifold3d==3.5.4
+matplotlib==3.11.2
+numpy==2.5.4
+shapely==2.2.0

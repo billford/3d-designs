@@ -1,0 +1,49 @@
+# Render every changed design from its published source and compare it with the
+# published STLs (ci/check_designs.py). A clean Linux machine, so it also shows
+# that the sources build for someone who isn't the author.
+name: designs
+on:
+  push:
+    paths: ["3D Designs/**", "ci/**", ".github/workflows/designs.yml"]
+  workflow_dispatch:      # by hand: checks every design
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      # the version the STLs were made with
+      OPENSCAD_VERSION: 2026.06.12
+      OPENSCAD_SHA256: 4e1739b3ec6314506ff6c5d34158143a2fc3ef857c9367b53d5e49ea2957e2bd
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: ci/requirements.txt
+      - run: pip install -r ci/requirements.txt
+      - id: cache
+        uses: actions/cache@v6
+        with:
+          path: ~/openscad
+          key: openscad-${{ env.OPENSCAD_VERSION }}
+      - name: Get OpenSCAD
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/openscad && cd ~/openscad
+          curl -fsSLO "https://files.openscad.org/snapshots/OpenSCAD-${OPENSCAD_VERSION}-x86_64.AppImage"
+          echo "${OPENSCAD_SHA256}  OpenSCAD-${OPENSCAD_VERSION}-x86_64.AppImage" | sha256sum -c
+          chmod +x *.AppImage && ./*.AppImage --appimage-extract > /dev/null && rm *.AppImage
+      - name: Libraries the AppImage expects from the system
+        run: sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends libegl1 libopengl0 libgl1 libglu1-mesa libfontconfig1 libharfbuzz0b libfribidi0 libgomp1
+      - name: Render and compare
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          export OPENSCAD="$HOME/openscad/squashfs-root/AppRun"
+          "$OPENSCAD" --version
+          python ci/check_designs.py ${BEFORE:+--since "$BEFORE"}
